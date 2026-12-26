@@ -1,36 +1,34 @@
 {
- "version": "0.5.3",
+ "version": "0.5.4",
  "fecha": "2026-12-26",
  "obligatoria": false,
  "notas": [
-  "Diseño: un uso = una planta que se diseña (tabla por uso); las plantas sin uso se asignan ahí mismo",
-  "Losas: reconoce aberturas (openings) de ETABS y las dibuja; ábacos más visibles en 3D",
-  "Malla superior del ábaco: se prolonga 35 cm sobre los casetones",
-  "Refuerzo superior de nervios: 1 barra (Ø10, Ø12; Ø16 excepcional)",
-  "Cortante de nervios según la pendiente del momento (sin falsos errores junto a apoyos)",
-  "Editor del nervio en ventana grande, con anterior/siguiente",
-  "Cálculo: excentricidad con el centro de masa acumulado de ETABS (XCCM)",
-  "Normativa › Rigidez: dibujos que explican cuánto más se deforma la viga fisurada",
-  "Icono UNIP en la barra de tareas"
+  "Cargas: nueva pestaña ordenada en 5 pasos y modelo de cargas en 3D (losas, barras y puntuales), por nivel o del edificio entero, editable con clic",
+  "Cargas especiales: nudos arrastrables con cotas, tramos parciales sobre vigas y nueva carga lineal libre sobre la losa",
+  "Modelo: colores por tipo de objeto (tipologías de losa) y colores de sección de ETABS",
+  "Normativa: φ explicado con ejemplos, dibujo de la falla y gráficos vinculados",
+  "Cálculo: formas modales animadas con los desplazamientos de ETABS y soluciones de deriva dibujadas (muros o columnas)",
+  "Diseño: muros de corte (ACI 318-19, 18.10) con las fuerzas de los pier de ETABS",
+  "Losas: ábacos con su forma real (en L, etc.) y malla superior recortada al contorno de la obra y a las aberturas"
  ],
  "runtime": "33.2.1",
  "archivos": [
   {
    "ruta": "app.asar",
-   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.5.3/app.asar",
-   "sha256": "e13612b2ebf09feff9192129727be5143e3435d2180bc56ddb1a6d3473847b62",
-   "bytes": 8916469
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.5.4/app.asar",
+   "sha256": "510f0e20e90db903f4248df20ae4927fb928467ffe1a81bfe92d40b0974aab49",
+   "bytes": 8981391
   },
   {
    "ruta": "conector/etabs.ps1",
-   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.5.3/conector_etabs.ps1",
-   "sha256": "833cbfa7ffea4f8e40b0bdce65c826ec4027d1fa1512802be0514b5e9cc94dc5",
-   "bytes": 78526
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.5.4/conector_etabs.ps1",
+   "sha256": "a8d6063a4617068b6b9a236c0b1b8ceac554e69d2a5e363e1cbfa10808334fc3",
+   "bytes": 86835
   }
  ],
  "parche": {
-  "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.5.3/UNIP-Estructuras-Parche-0.5.3.exe",
-  "sha256": "f8c00e3f1daf182b587805a661638f9fc7c5bb73cfc5fa02b7a13c44287f0a3c",
-  "bytes": 1752235
+  "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.5.4/UNIP-Estructuras-Parche-0.5.4.exe",
+  "sha256": "e2fe3fd685ab92790e4c898a72f5b3ea3e305ed2eedf72d54adeba9a02b30301",
+  "bytes": 1769244
  }
 }

@@ -1,0 +1,34 @@
+{
+ "version": "0.5.4",
+ "fecha": "2026-12-26",
+ "obligatoria": false,
+ "notas": [
+  "Cargas: nueva pestaña ordenada en 5 pasos y modelo de cargas en 3D (losas, barras y puntuales), por nivel o del edificio entero, editable con clic",
+  "Cargas especiales: nudos arrastrables con cotas, tramos parciales sobre vigas y nueva carga lineal libre sobre la losa",
+  "Modelo: colores por tipo de objeto (tipologías de losa) y colores de sección de ETABS",
+  "Normativa: φ explicado con ejemplos, dibujo de la falla y gráficos vinculados",
+  "Cálculo: formas modales animadas con los desplazamientos de ETABS y soluciones de deriva dibujadas (muros o columnas)",
+  "Diseño: muros de corte (ACI 318-19, 18.10) con las fuerzas de los pier de ETABS",
+  "Losas: ábacos con su forma real (en L, etc.) y malla superior recortada al contorno de la obra y a las aberturas"
+ ],
+ "runtime": "33.2.1",
+ "archivos": [
+  {
+   "ruta": "app.asar",
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.5.4/app.asar",
+   "sha256": "510f0e20e90db903f4248df20ae4927fb928467ffe1a81bfe92d40b0974aab49",
+   "bytes": 8981391
+  },
+  {
+   "ruta": "conector/etabs.ps1",
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.5.4/conector_etabs.ps1",
+   "sha256": "a8d6063a4617068b6b9a236c0b1b8ceac554e69d2a5e363e1cbfa10808334fc3",
+   "bytes": 86835
+  }
+ ],
+ "parche": {
+  "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.5.4/UNIP-Estructuras-Parche-0.5.4.exe",
+  "sha256": "e2fe3fd685ab92790e4c898a72f5b3ea3e305ed2eedf72d54adeba9a02b30301",
+  "bytes": 1769244
+ }
+}
