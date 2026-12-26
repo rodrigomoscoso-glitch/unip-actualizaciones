@@ -1,0 +1,23 @@
+{
+ "version": "0.5.2",
+ "fecha": "2026-12-26",
+ "obligatoria": false,
+ "notas": [
+  "Icono UNIP en el programa, accesos directos e instalador",
+  "Siempre abre en la pantalla de inicio",
+  "Acerca de: versión y créditos (Ing. Carlos Rodrigo Moscoso Nuñez)",
+  "Edificios judiciales: categoría de importancia III",
+  "Abrir modelo ETABS: muestra directamente los archivos .EDB",
+  "Sismo: corregidas las verificaciones del espectro que salían con ✕",
+  "Inercias fisuradas pasan a Normativa › Rigidez del modelo; Generar más simple",
+  "Diseño: plantas agrupadas por uso (planta tipo y cubierta aparte)",
+  "Losas: se muestran los refuerzos, malla superior propia en ábacos, viguetas SOBOPRET VT10–VT60, botón Recalcular y verificar"
+ ],
+ "runtime": "33.2.1",
+ "archivos": [],
+ "instalador": {
+  "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.5.2/UNIP-Estructuras-Setup-0.5.2.exe",
+  "sha256": "560463e9784822809fe4604067859c87ade6ff155756581ab08d9c17125573d1",
+  "bytes": 85751981
+ }
+}

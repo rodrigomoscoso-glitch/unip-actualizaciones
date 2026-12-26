@@ -1,25 +1,23 @@
 {
- "version": "0.5.1",
- "fecha": "2026-12-25",
+ "version": "0.5.2",
+ "fecha": "2026-12-26",
  "obligatoria": false,
  "notas": [
-  "Licencia de funcionamiento por equipo",
-  "Actualizaciones automáticas con el botón Actualizar",
-  "Losas: vigas, viguetas y macizas; comprobaciones con causa y solución"
+  "Icono UNIP en el programa, accesos directos e instalador",
+  "Siempre abre en la pantalla de inicio",
+  "Acerca de: versión y créditos (Ing. Carlos Rodrigo Moscoso Nuñez)",
+  "Edificios judiciales: categoría de importancia III",
+  "Abrir modelo ETABS: muestra directamente los archivos .EDB",
+  "Sismo: corregidas las verificaciones del espectro que salían con ✕",
+  "Inercias fisuradas pasan a Normativa › Rigidez del modelo; Generar más simple",
+  "Diseño: plantas agrupadas por uso (planta tipo y cubierta aparte)",
+  "Losas: se muestran los refuerzos, malla superior propia en ábacos, viguetas SOBOPRET VT10–VT60, botón Recalcular y verificar"
  ],
  "runtime": "33.2.1",
- "archivos": [
-  {
-   "ruta": "app.asar",
-   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.5.1/app.asar",
-   "sha256": "b2b3d410a948f31a294fb434c7b96b9bea10031779a40a151806e3bcaca46930",
-   "bytes": 8779559
-  },
-  {
-   "ruta": "conector/etabs.ps1",
-   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.5.1/conector_etabs.ps1",
-   "sha256": "d037b61e3a4c1427a433d1de762081dcdc7ec8c25311896d15e014eee023e5df",
-   "bytes": 77862
-  }
- ]
+ "archivos": [],
+ "instalador": {
+  "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.5.2/UNIP-Estructuras-Setup-0.5.2.exe",
+  "sha256": "560463e9784822809fe4604067859c87ade6ff155756581ab08d9c17125573d1",
+  "bytes": 85751981
+ }
 }
