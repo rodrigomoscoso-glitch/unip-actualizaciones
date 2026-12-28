@@ -1,0 +1,31 @@
+{
+ "version": "0.6.0",
+ "fecha": "2026-12-28",
+ "obligatoria": false,
+ "notas": [
+  "Diseño › Vigas: vigas continuas por eje y piso, viga tipo (iguales de distintos pisos), alzado con armado tipo CYPECAD editable, diagramas de momento, cortante y As; ACI 318-19 cap. 9 y 18.6",
+  "Diseño › Columnas: diagramas de interacción P-M en los dos ejes con las combinaciones de ETABS, flexocompresión biaxial (Bresler), confinamiento, cortante por capacidad y columna fuerte–viga débil (18.7)",
+  "Diseño › Muros: se reconocen por su sección Wall; UNIP asigna etiquetas pier solo en la versión generada; diagrama de interacción en el plano",
+  "Verificación independiente: UNIP lee el diseño de ETABS (ACI 318-19) y compara el acero requerido viga por viga y columna por columna"
+ ],
+ "runtime": "33.2.1",
+ "archivos": [
+  {
+   "ruta": "app.asar",
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.0/app.asar",
+   "sha256": "e301d76248e5b42911cb8e3b1cbb96b505e8267cde6347ad5843480e4fd418ea",
+   "bytes": 9058888
+  },
+  {
+   "ruta": "conector/etabs.ps1",
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.0/conector_etabs.ps1",
+   "sha256": "7e5e3edbdee8d48d027e2d08ee5cd9c5731ca58e4ff4d09ffdbef7758c014b95",
+   "bytes": 100461
+  }
+ ],
+ "parche": {
+  "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.0/UNIP-Estructuras-Parche-0.6.0.exe",
+  "sha256": "83dfd9f38fcb573a117b81227891f65877392176184549732be226536a9bc4d9",
+  "bytes": 1792683
+ }
+}
