@@ -1,25 +1,33 @@
 {
- "version": "0.5.1",
- "fecha": "2026-12-25",
+ "version": "0.5.5",
+ "fecha": "2026-12-28",
  "obligatoria": false,
  "notas": [
-  "Licencia de funcionamiento por equipo",
-  "Actualizaciones automáticas con el botón Actualizar",
-  "Losas: vigas, viguetas y macizas; comprobaciones con causa y solución"
+  "Cargas: una vista principal con el modelo de cargas en 3D; tipos, asignación a losas, cargas especiales y tabla se abren cada uno en su ventana",
+  "Cálculo: gráficos por piso al estilo de ETABS (cota, leyenda), incluida la planta baja",
+  "Irregularidad torsional: dirección tomada del diafragma (corrige SEX/SEY), planta del borde que más se desplaza, factor Ax y muro dibujado para corregirla",
+  "Centros de masa y rigidez: muro dibujado que lleva el CR al CM en cada piso",
+  "Esbeltez: k con el ábaco de Jackson–Moreland si el piso es desplazable (Q > 0,05), límites 22 / 34, vista 3D de columnas y lado mínimo",
+  "Losas: 2 barras base por nervio en 3D y planilla de acero con barras de 12 m, traslapes clase B, desperdicio y kg a comprar"
  ],
  "runtime": "33.2.1",
  "archivos": [
   {
    "ruta": "app.asar",
-   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.5.1/app.asar",
-   "sha256": "b2b3d410a948f31a294fb434c7b96b9bea10031779a40a151806e3bcaca46930",
-   "bytes": 8779559
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.5.5/app.asar",
+   "sha256": "9633126b0ca1c2dd00b2e9202ce66dd5ef025329b35d2a77e4bdd637dcf9ec8e",
+   "bytes": 9013026
   },
   {
    "ruta": "conector/etabs.ps1",
-   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.5.1/conector_etabs.ps1",
-   "sha256": "d037b61e3a4c1427a433d1de762081dcdc7ec8c25311896d15e014eee023e5df",
-   "bytes": 77862
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.5.5/conector_etabs.ps1",
+   "sha256": "a8d6063a4617068b6b9a236c0b1b8ceac554e69d2a5e363e1cbfa10808334fc3",
+   "bytes": 86835
   }
- ]
+ ],
+ "parche": {
+  "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.5.5/UNIP-Estructuras-Parche-0.5.5.exe",
+  "sha256": "ddb8ec237342c2b45df5699e8ab1e9789a9cc3bbfdccd58cd4e2d2a773c7b336",
+  "bytes": 1777226
+ }
 }
