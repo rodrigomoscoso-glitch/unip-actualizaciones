@@ -1,0 +1,32 @@
+{
+ "version": "0.6.4",
+ "fecha": "2026-12-29",
+ "obligatoria": false,
+ "notas": [
+  "Diseño: edición del armado sobre el alzado de vigas (clic en barras, refuerzos y estribos)",
+  "Ver cálculo con fórmula, valores y artículo en cada comprobación",
+  "Barras de 12 m: empalmes clase B fuera de nudos y de 2h (vigas) y en la mitad central (columnas); ganchos ldh",
+  "Estribos Ø6/Ø8 como opción, con aviso de 25.7.2.2",
+  "Columnas: armado simétrico, separación libre 25.2.3/25.7.2.3, alzado con empalmes y zonas lo, separaciones al cm"
+ ],
+ "runtime": "33.2.1",
+ "archivos": [
+  {
+   "ruta": "app.asar",
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.4/app.asar",
+   "sha256": "b038299b0964527481a20b4e7863137c3fd47d1eec26f1c7c94e43d2323532ec",
+   "bytes": 9137419
+  },
+  {
+   "ruta": "conector/etabs.ps1",
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.4/conector_etabs.ps1",
+   "sha256": "6efe870a81189e0cf2b0aa2906122073323c6a8d5dc415792d0ede121cb4b244",
+   "bytes": 101462
+  }
+ ],
+ "parche": {
+  "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.4/UNIP-Estructuras-Parche-0.6.4.exe",
+  "sha256": "f5e443fb34f7cbd878bd6a705a059142738777f01bc7df03896ec5da49c0a993",
+  "bytes": 1810667
+ }
+}
