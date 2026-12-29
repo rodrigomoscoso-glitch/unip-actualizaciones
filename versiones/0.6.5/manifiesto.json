@@ -1,0 +1,35 @@
+{
+ "version": "0.6.5",
+ "fecha": "2026-12-29",
+ "obligatoria": false,
+ "notas": [
+  "Nueva pestaña Pórticos en Diseño: eje en planta, elevación con vigas, columnas y muros, tabla por vano editable, diagramas M y V alineados y flecha de cada vano",
+  "Losas: control de flechas ACI 24.2 con la deformada de ETABS, Ie (24.2.3.5) y diferida λΔ (24.2.4), mapa y perfil de deformaciones",
+  "Losas: plano «Dónde y cómo reforzar» con macizado de nervios, estribos de punzonamiento y ábacos agrandados",
+  "Losas: punzonamiento fuera del ábaco descuenta la carga interior y cuenta solo los lados con losa",
+  "Losas: patillas solo en bordes sin continuidad",
+  "Cargas: un solo plano (sin 3D); los botones de tipos de carga vuelven a funcionar en la ventana",
+  "Cálculo: todas las verificaciones van siempre a la memoria",
+  "Conector: lee los desplazamientos de los nudos de losa por PP, CM y CV"
+ ],
+ "runtime": "33.2.1",
+ "archivos": [
+  {
+   "ruta": "app.asar",
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.5/app.asar",
+   "sha256": "d6e1ec9c82e12feb9677857e3df91216bd9718abd25e12f0c5ddb0d285e5a394",
+   "bytes": 9181172
+  },
+  {
+   "ruta": "conector/etabs.ps1",
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.5/conector_etabs.ps1",
+   "sha256": "43315ed1e25f53277fc36e783fe973e6905172ce047bb4e7e5913c7b7ec800f2",
+   "bytes": 104295
+  }
+ ],
+ "parche": {
+  "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.5/UNIP-Estructuras-Parche-0.6.5.exe",
+  "sha256": "87a26d4f5bef87946bc51491f2e62c43be1735aede984a2ed2a72f2b32b93b1e",
+  "bytes": 1822162
+ }
+}
