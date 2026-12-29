@@ -1,0 +1,30 @@
+{
+ "version": "0.6.3",
+ "fecha": "2026-12-28",
+ "obligatoria": false,
+ "notas": [
+  "Diseño interactivo: planta del piso al lado para elegir viga, columna o muro con un clic (verde cumple, rojo no cumple)",
+  "Columnas: tabla de armado por piso editable (esquinas, cara X, cara Y, estribos), agrupaciones de columnas iguales y resumen de esfuerzos pésimos por piso",
+  "Muros: los muros unidos (núcleo de ascensor, muros en L, T o U) se diseñan como un solo grupo con la sección completa, diagramas de interacción en los dos ejes, cortante por almas y elementos de borde"
+ ],
+ "runtime": "33.2.1",
+ "archivos": [
+  {
+   "ruta": "app.asar",
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.3/app.asar",
+   "sha256": "c2d60bf27c186b670fab1276d52406cecaf12fbad35ce5b1fa79db3cd6ccdafb",
+   "bytes": 9119238
+  },
+  {
+   "ruta": "conector/etabs.ps1",
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.3/conector_etabs.ps1",
+   "sha256": "6efe870a81189e0cf2b0aa2906122073323c6a8d5dc415792d0ede121cb4b244",
+   "bytes": 101462
+  }
+ ],
+ "parche": {
+  "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.3/UNIP-Estructuras-Parche-0.6.3.exe",
+  "sha256": "95943e83b2deb3a516d3ceeadc11e00f8fba29f59f3b7abbbdbc4b1bab4d1c5e",
+  "bytes": 1805444
+ }
+}
