@@ -1,32 +1,30 @@
 {
- "version": "0.6.1",
+ "version": "0.6.2",
  "fecha": "2026-12-28",
  "obligatoria": false,
  "notas": [
-  "Sismo: el destino fija la categoría de importancia (judicial y gubernamental III; IV solo hospitales, bomberos, policía y defensa civil)",
-  "Generar: al crear una versión a partir de otra se confirma el sistema sísmico (R, Cd, deriva límite); cada versión se verifica con los suyos",
-  "Cálculo: participación modal con la verificación junto a las formas modales; derivas mostradas tal como las da ETABS; compresión en columnas con vista 3D; casilla para incluir cada verificación en la memoria",
-  "Losas: muros dibujados con su espesor y como apoyo de la losa; la malla del ábaco se prolonga hasta donde hace falta y ya no se colocan refuerzos de nervio sobre los ábacos",
-  "Se quitaron las referencias a otros programas"
+  "Cargas: plano isométrico de todo el nivel; clic o recuadro para elegir losas y asignarles su tipo de carga; cargas puntuales, lineales y de área se dibujan y se mueven sobre el plano con sus nudos",
+  "Sismo: la categoría de importancia se aplica sola al abrir el proyecto según el destino (judicial → III)",
+  "Cálculo: corregido el encabezado desconfigurado; el sistema con que se verifica cada versión va debajo"
  ],
  "runtime": "33.2.1",
  "archivos": [
   {
    "ruta": "app.asar",
-   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.1/app.asar",
-   "sha256": "16f6f500285ac92b6bcf595b71464c2cb033b0052cca711300367c23bffb5200",
-   "bytes": 9074533
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.2/app.asar",
+   "sha256": "811b425d4f32e6eec70bf1085f4575404e3730e2a903fb7f1ff872006f33446e",
+   "bytes": 9094041
   },
   {
    "ruta": "conector/etabs.ps1",
-   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.1/conector_etabs.ps1",
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.2/conector_etabs.ps1",
    "sha256": "7e5e3edbdee8d48d027e2d08ee5cd9c5731ca58e4ff4d09ffdbef7758c014b95",
    "bytes": 100461
   }
  ],
  "parche": {
-  "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.1/UNIP-Estructuras-Parche-0.6.1.exe",
-  "sha256": "fc2c4c7534c24871380de363b4cfb24dac012406a72109a143345046aa90f3fd",
-  "bytes": 1795879
+  "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.2/UNIP-Estructuras-Parche-0.6.2.exe",
+  "sha256": "aab7dce85a90f75ccf932c0e7f94f955a3fa9e21cb5dee5085edb17c8e5c2f3f",
+  "bytes": 1799726
  }
 }
