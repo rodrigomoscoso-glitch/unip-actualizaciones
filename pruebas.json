@@ -1,35 +1,31 @@
 {
- "version": "0.6.5",
- "fecha": "2026-12-29",
+ "version": "0.6.6",
+ "fecha": "2026-12-30",
  "obligatoria": false,
  "notas": [
-  "Nueva pestaña Pórticos en Diseño: eje en planta, elevación con vigas, columnas y muros, tabla por vano editable, diagramas M y V alineados y flecha de cada vano",
-  "Losas: control de flechas ACI 24.2 con la deformada de ETABS, Ie (24.2.3.5) y diferida λΔ (24.2.4), mapa y perfil de deformaciones",
-  "Losas: plano «Dónde y cómo reforzar» con macizado de nervios, estribos de punzonamiento y ábacos agrandados",
-  "Losas: punzonamiento fuera del ábaco descuenta la carga interior y cuenta solo los lados con losa",
-  "Losas: patillas solo en bordes sin continuidad",
-  "Cargas: un solo plano (sin 3D); los botones de tipos de carga vuelven a funcionar en la ventana",
-  "Cálculo: todas las verificaciones van siempre a la memoria",
-  "Conector: lee los desplazamientos de los nudos de losa por PP, CM y CV"
+  "Modelo ETABS: solo se dibujan los ejes que caen sobre la estructura (los de otros bloques del mismo archivo se omiten con aviso)",
+  "Lectura: avisa si una losa tiene en ETABS una altura distinta a la de su nombre (p. ej. LR h=30 cm con 25 cm)",
+  "Conector: lee altura total, nervios y separación de losas reticulares y nervadas",
+  "Flechas: usa el caso de carga de cada patrón aunque se llame Dead o Live"
  ],
  "runtime": "33.2.1",
  "archivos": [
   {
    "ruta": "app.asar",
-   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.5/app.asar",
-   "sha256": "d6e1ec9c82e12feb9677857e3df91216bd9718abd25e12f0c5ddb0d285e5a394",
-   "bytes": 9181172
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.6/app.asar",
+   "sha256": "d43539fa293b771625d4ea6245df845ccf8e65d516a79a2f74338d7ff825cc03",
+   "bytes": 9182257
   },
   {
    "ruta": "conector/etabs.ps1",
-   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.5/conector_etabs.ps1",
-   "sha256": "43315ed1e25f53277fc36e783fe973e6905172ce047bb4e7e5913c7b7ec800f2",
-   "bytes": 104295
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.6/conector_etabs.ps1",
+   "sha256": "84b05a34fa532406b4db222444dc6a7aa9872db14cb962c93c19f07e097a4e29",
+   "bytes": 105463
   }
  ],
  "parche": {
-  "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.5/UNIP-Estructuras-Parche-0.6.5.exe",
-  "sha256": "87a26d4f5bef87946bc51491f2e62c43be1735aede984a2ed2a72f2b32b93b1e",
-  "bytes": 1822162
+  "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.6/UNIP-Estructuras-Parche-0.6.6.exe",
+  "sha256": "d0850ad87abd5634a2305ede71871e94d1ac8d08fe15b047cb3618940513b2bb",
+  "bytes": 1822660
  }
 }

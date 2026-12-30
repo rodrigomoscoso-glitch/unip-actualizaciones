@@ -1,0 +1,31 @@
+{
+ "version": "0.6.6",
+ "fecha": "2026-12-30",
+ "obligatoria": false,
+ "notas": [
+  "Modelo ETABS: solo se dibujan los ejes que caen sobre la estructura (los de otros bloques del mismo archivo se omiten con aviso)",
+  "Lectura: avisa si una losa tiene en ETABS una altura distinta a la de su nombre (p. ej. LR h=30 cm con 25 cm)",
+  "Conector: lee altura total, nervios y separación de losas reticulares y nervadas",
+  "Flechas: usa el caso de carga de cada patrón aunque se llame Dead o Live"
+ ],
+ "runtime": "33.2.1",
+ "archivos": [
+  {
+   "ruta": "app.asar",
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.6/app.asar",
+   "sha256": "d43539fa293b771625d4ea6245df845ccf8e65d516a79a2f74338d7ff825cc03",
+   "bytes": 9182257
+  },
+  {
+   "ruta": "conector/etabs.ps1",
+   "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.6/conector_etabs.ps1",
+   "sha256": "84b05a34fa532406b4db222444dc6a7aa9872db14cb962c93c19f07e097a4e29",
+   "bytes": 105463
+  }
+ ],
+ "parche": {
+  "url": "https://raw.githubusercontent.com/rodrigomoscoso-glitch/unip-actualizaciones/main/versiones/0.6.6/UNIP-Estructuras-Parche-0.6.6.exe",
+  "sha256": "d0850ad87abd5634a2305ede71871e94d1ac8d08fe15b047cb3618940513b2bb",
+  "bytes": 1822660
+ }
+}
